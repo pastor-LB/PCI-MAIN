@@ -8,6 +8,7 @@ import Section from "@/components/ui/Section";
 import Card from "@/components/ui/Card";
 import DonatePanel from "@/components/sections/DonatePanel";
 import { ShieldCheck } from "lucide-react";
+import LegacyBanner from "@/components/sections/LegacyBanner";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Donate to Park City Initiative | Support Bridgeport Families | 501(c)(3) Tax-Deductible",
@@ -49,6 +50,7 @@ export default function DonatePage() {
       />
       <PageHero title="Your Gift Changes Everything for a Bridgeport Family." tall />
       <Breadcrumbs items={breadcrumbItems} />
+      <LegacyBanner />
 
       <Section background="white">
         <DonatePanel />
