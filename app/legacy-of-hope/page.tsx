@@ -16,7 +16,7 @@ const ZEFFY_FORM = "legacy-of-hope-giving-campaign-2";
 const ZEFFY_URL = `https://www.zeffy.com/en-US/donation-form/${ZEFFY_FORM}`;
 
 const monthly = [
-  { amount: "$50", year: "$600 for the year", note: "Legacy Builder: become one of the 125 individuals to pledge $50 a month and help us reach our goal!" },
+  { amount: "$50", year: "$600 for the year", note: "Join the 125 Legacy Builders whose $50 monthly pledges will reach our goal. Every pledge brings us closer!" },
   { amount: "$40", year: "$480 for the year" },
   { amount: "$30", year: "$360 for the year" },
   { amount: "$20", year: "$240 for the year" },
