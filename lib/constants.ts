@@ -61,6 +61,7 @@ export const NAV_LINKS = [
     href: "/volunteer",
     children: [
       { label: "Donate", href: "/donate" },
+      { label: "2027 Legacy of Hope", href: "/legacy-of-hope" },
       { label: "Volunteer", href: "/volunteer" },
       { label: "Walk-A-Thon", href: "/walk-a-thon" },
     ],
