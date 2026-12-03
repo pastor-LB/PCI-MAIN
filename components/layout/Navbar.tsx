@@ -190,13 +190,41 @@ export default function Navbar() {
             >
               VOLUNTEER
             </Link>
-            <Link
-              href="/donate"
-              className="px-4 py-2 text-sm font-semibold text-brand-purple bg-brand-gold
-                         rounded-md hover:opacity-90 transition-opacity"
-            >
-              DONATE
-            </Link>
+            <div className="relative group">
+              <Link
+                href="/donate"
+                aria-haspopup="true"
+                className="flex items-center gap-1 px-4 py-2 text-sm font-semibold text-brand-purple bg-brand-gold
+                           rounded-md hover:opacity-90 transition-opacity"
+              >
+                DONATE
+                <ChevronDown size={14} className="transition-transform duration-200 group-hover:rotate-180" />
+              </Link>
+              <div
+                className="invisible absolute right-0 top-full z-50 w-60 pt-2 opacity-0 transition-opacity duration-150
+                           group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"
+              >
+                <div className="overflow-hidden rounded-md bg-white shadow-xl" role="menu">
+                  {[
+                    { label: "Donate", href: "/donate" },
+                    { label: "2027 Legacy of Hope", href: "/legacy-of-hope" },
+                  ].map((child) => (
+                    <Link
+                      key={child.href}
+                      href={child.href}
+                      role="menuitem"
+                      className={`block border-b border-gray-100 px-4 py-3 text-sm font-medium last:border-0 transition-colors duration-100 ${
+                        isActive(child.href)
+                          ? "bg-brand-purple/10 text-brand-purple font-semibold"
+                          : "text-gray-700 hover:bg-brand-purple hover:text-white"
+                      }`}
+                    >
+                      {child.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Mobile hamburger */}
@@ -313,6 +341,14 @@ export default function Navbar() {
                            font-semibold hover:opacity-90 transition-opacity"
               >
                 DONATE
+              </Link>
+              <Link
+                href="/legacy-of-hope"
+                onClick={() => setMobileOpen(false)}
+                className="text-center py-3 text-brand-gold-light border border-brand-gold rounded-md
+                           font-semibold hover:bg-white/10 transition-colors"
+              >
+                2027 LEGACY OF HOPE
               </Link>
             </div>
           </div>
