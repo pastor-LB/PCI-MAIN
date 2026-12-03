@@ -4,6 +4,7 @@ import { SITE } from "@/lib/constants";
 const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
   { path: "/", priority: 1.0, changeFrequency: "weekly" },
   { path: "/donate", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/legacy-of-hope", priority: 0.9, changeFrequency: "weekly" },
   { path: "/get-help", priority: 0.9, changeFrequency: "weekly" },
   { path: "/programs", priority: 0.9, changeFrequency: "monthly" },
   { path: "/one-meal", priority: 0.8, changeFrequency: "monthly" },
