@@ -151,6 +151,12 @@ export default function LegacyOfHopePage() {
           Pledges and gifts are processed securely through Zeffy, so 100% of your gift goes to Park
           City Initiative. Gifts are tax-deductible to the extent allowed by law.
         </p>
+        <div className="mx-auto mt-6 max-w-2xl rounded-xl border-l-4 border-brand-gold bg-brand-cream px-5 py-4 text-sm text-brand-charcoal">
+          <strong>Please note:</strong> At checkout, Zeffy will ask for an optional contribution to
+          support their free platform. This contribution is <strong>not required</strong> to give.
+          To skip it, choose <strong>&ldquo;Other&rdquo;</strong> in the contribution box and enter{" "}
+          <strong>$0</strong>.
+        </div>
         <div className="mx-auto mt-8 max-w-2xl overflow-hidden rounded-2xl shadow-lg">
           <iframe
             title="2027 Legacy of Hope pledge form"
