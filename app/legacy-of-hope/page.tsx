@@ -3,7 +3,7 @@ import { generatePageMetadata } from "@/lib/metadata";
 import PageHero from "@/components/sections/PageHero";
 import Section from "@/components/ui/Section";
 import Button from "@/components/ui/Button";
-import { Award, CalendarHeart, Gift, HeartHandshake } from "lucide-react";
+import { Award, CalendarHeart, Gift } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "2027 Legacy of Hope Giving Campaign",
@@ -15,30 +15,14 @@ export const metadata: Metadata = generatePageMetadata({
 const ZEFFY_FORM = "legacy-of-hope-giving-campaign-2";
 const ZEFFY_URL = `https://www.zeffy.com/en-US/donation-form/${ZEFFY_FORM}`;
 
-const options = [
-  {
-    icon: HeartHandshake,
-    amount: "$50",
-    per: "a month for 12 months",
-    title: "Legacy Builder",
-    text: "Become one of the 125 individuals to make a pledge of $50 a month for 12 months and help us reach our goal!",
-    featured: true,
-  },
-  {
-    icon: CalendarHeart,
-    amount: "$25",
-    per: "a month for 12 months",
-    title: "Hope Partner",
-    text: "Give a pledge of $25 a month and walk with us all year long.",
-  },
-  {
-    icon: Gift,
-    amount: "Any amount",
-    per: "one-time gift",
-    title: "One-Time Gift",
-    text: "Give a one-time gift of any amount. Every gift counts toward our goal.",
-  },
+const monthly = [
+  { amount: "$50", year: "$600 for the year", note: "Legacy Builder: become one of the 125 individuals to pledge $50 a month and help us reach our goal!" },
+  { amount: "$40", year: "$480 for the year" },
+  { amount: "$30", year: "$360 for the year" },
+  { amount: "$20", year: "$240 for the year" },
 ];
+
+const oneTime = ["$600", "$500", "$400", "$300"];
 
 const services = [
   "Food Pantry",
@@ -101,24 +85,43 @@ export default function LegacyOfHopePage() {
         <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
           Choose Your Gift
         </h2>
-        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-3">
-          {options.map(({ icon: Icon, amount, per, title, text, featured }) => (
-            <div
-              key={title}
-              className={`flex min-w-0 flex-col rounded-2xl bg-white p-6 text-center shadow-md ${
-                featured ? "ring-2 ring-brand-gold" : ""
-              }`}
-            >
-              <Icon className="mx-auto h-8 w-8 text-brand-gold" aria-hidden="true" />
-              <p className="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold-dark">
-                {title}
-              </p>
-              <p className="mt-2 font-heading text-4xl font-bold text-brand-purple">{amount}</p>
-              <p className="text-sm text-brand-gray">{per}</p>
-              <p className="mt-4 text-brand-charcoal">{text}</p>
+        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="flex min-w-0 flex-col rounded-2xl bg-white p-6 shadow-md ring-2 ring-brand-gold sm:p-8">
+            <CalendarHeart className="h-8 w-8 text-brand-gold" aria-hidden="true" />
+            <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-purple">Monthly Pledge</h3>
+            <p className="text-sm text-brand-gray">For 12 months</p>
+            <ul className="mt-5 space-y-3">
+              {monthly.map(({ amount, year, note }) => (
+                <li key={amount} className="min-w-0 rounded-xl bg-brand-cream px-4 py-3">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+                    <span className="font-heading text-2xl font-bold text-brand-purple">
+                      {amount}
+                      <span className="text-base font-normal text-brand-gray"> / month</span>
+                    </span>
+                    <span className="text-sm text-brand-gray">{year}</span>
+                  </div>
+                  {note ? <p className="mt-1 text-sm font-semibold text-brand-gold-dark">{note}</p> : null}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="flex min-w-0 flex-col rounded-2xl bg-white p-6 shadow-md sm:p-8">
+            <Gift className="h-8 w-8 text-brand-gold" aria-hidden="true" />
+            <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-purple">One-Time Gift</h3>
+            <p className="text-sm text-brand-gray">Give once, at any level</p>
+            <div className="mt-5 grid grid-cols-2 gap-3">
+              {oneTime.map((amt) => (
+                <div key={amt} className="rounded-xl bg-brand-cream px-4 py-4 text-center font-heading text-2xl font-bold text-brand-purple">
+                  {amt}
+                </div>
+              ))}
             </div>
-          ))}
+            <p className="mt-4 text-center text-brand-charcoal">or a gift of any amount</p>
+          </div>
         </div>
+        <p className="mt-6 text-center text-sm text-brand-gray">
+          On the pledge form below, choose <strong>Monthly</strong> or <strong>One-time</strong>, then select your amount.
+        </p>
         <p className="mx-auto mt-10 max-w-3xl text-center text-lg italic leading-relaxed text-brand-charcoal">
           Your gift, whatever the amount, becomes part of something bigger. It helps put food on a
           table, opens doors to opportunity, supports a child&apos;s future, and strengthens an
