@@ -3,7 +3,7 @@ import StatCard from "@/components/ui/StatCard";
 import Section from "@/components/ui/Section";
 
 const stats = [
-  { value: "1,000,000+", label: "Meals Distributed in 2025", icon: <Utensils /> },
+  { value: "1,043,000", label: "Meals Distributed in 2025", icon: <Utensils /> },
   { value: "5,650", label: "Senior Care Boxes Delivered", icon: <HeartHandshake /> },
   { value: "220+", label: "Children in Life-Skills Training", icon: <GraduationCap /> },
   { value: "27+", label: "Years Serving Bridgeport", icon: <CalendarDays /> },
