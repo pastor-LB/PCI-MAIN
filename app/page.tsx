@@ -7,6 +7,7 @@ import MissionClarity from "@/components/sections/MissionClarity";
 import ProgramCards from "@/components/sections/ProgramCards";
 import DonateWidget from "@/components/sections/DonateWidget";
 import LegacyBanner from "@/components/sections/LegacyBanner";
+import LegacyPopup from "@/components/sections/LegacyPopup";
 import NewsletterSignup from "@/components/sections/NewsletterSignup";
 
 export const metadata: Metadata = generatePageMetadata({
@@ -32,6 +33,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }}
       />
       <Hero />
+      <LegacyPopup />
       <LegacyBanner />
       <ImpactStats />
       <MissionClarity />
