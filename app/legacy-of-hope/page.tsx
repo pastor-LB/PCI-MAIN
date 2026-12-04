@@ -82,6 +82,11 @@ export default function LegacyOfHopePage() {
       </Section>
 
       <Section background="cream">
+        <div className="mb-8 text-center">
+          <Button href="#pledge" variant="gold" size="lg" rounded>
+            Make My Pledge
+          </Button>
+        </div>
         <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
           Choose Your Gift
         </h2>
