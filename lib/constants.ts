@@ -23,7 +23,7 @@ export const SITE = {
   ein: "90-0074489",
   founded: 1999,
   stats: {
-    meals: "1,000,000+",
+    meals: "1,043,000",
     families: "900+",
     seniors: "5,650",
     children: "220+",
