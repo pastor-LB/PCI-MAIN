@@ -24,19 +24,6 @@ const monthly = [
 
 const oneTime = ["$600", "$500", "$400", "$300"];
 
-const services = [
-  "Food Pantry",
-  "Nutrition Classes",
-  "Financial Literacy",
-  "Neighborhood Clinic",
-  "College & Career Services",
-  "Mental Health Service",
-  "Family Support Groups",
-  "Youth Leadership Development",
-  "Addiction Recovery Services",
-  "Support Groups",
-];
-
 export default function LegacyOfHopePage() {
   return (
     <>
@@ -63,21 +50,6 @@ export default function LegacyOfHopePage() {
             <p className="mt-2 font-heading text-5xl font-bold">$75,000</p>
             <p className="mt-3 text-white/85">Help us reach our goal of empowering families!</p>
           </div>
-        </div>
-
-        <div className="mx-auto mt-12 max-w-4xl">
-          <h2 className="text-center font-heading text-2xl font-semibold text-brand-purple sm:text-3xl">
-            One Stop Shop Community Market
-          </h2>
-          <div className="mx-auto mt-3 h-1 w-20 rounded bg-brand-gold" />
-          <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
-            {services.map((s) => (
-              <li key={s} className="flex min-w-0 items-center gap-3 text-brand-charcoal">
-                <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-gold" aria-hidden="true" />
-                {s}
-              </li>
-            ))}
-          </ul>
         </div>
       </Section>
 
