@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { generatePageMetadata } from "@/lib/metadata";
 import PageHero from "@/components/sections/PageHero";
 import Section from "@/components/ui/Section";
-import Button from "@/components/ui/Button";
 import { Award, CalendarHeart, Gift } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
@@ -27,13 +26,7 @@ const oneTime = ["$600", "$500", "$400", "$300"];
 export default function LegacyOfHopePage() {
   return (
     <>
-      <PageHero title="2027 Legacy of Hope" subtitle="Become part of the legacy." tall>
-        <div className="mt-8">
-          <Button href="#pledge" variant="gold" size="lg" rounded>
-            Make My Pledge
-          </Button>
-        </div>
-      </PageHero>
+      <PageHero title="2027 Legacy of Hope" subtitle="Become part of the legacy." tall />
 
       <Section background="white">
         <div className="mx-auto max-w-3xl text-center">
@@ -54,11 +47,6 @@ export default function LegacyOfHopePage() {
       </Section>
 
       <Section background="cream">
-        <div className="mb-8 text-center">
-          <Button href="#pledge" variant="gold" size="lg" rounded>
-            Make My Pledge
-          </Button>
-        </div>
         <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
           Choose Your Gift
         </h2>
