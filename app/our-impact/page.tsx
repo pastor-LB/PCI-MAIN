@@ -28,7 +28,7 @@ const stats = [
   { value: "5,650", label: "Senior Care Boxes", icon: <HeartHandshake /> },
   { value: "220", label: "Children in Life-Skills Training", icon: <GraduationCap /> },
   { value: "60", label: "Students Sponsored — Inspire Sports Camp", icon: <Trophy /> },
-  { value: "241+", label: "Active Volunteers", icon: <Sparkles /> },
+  { value: "200+", label: "Active Volunteers", icon: <Sparkles /> },
 ];
 
 export default function OurImpactPage() {
