@@ -27,7 +27,7 @@ export const SITE = {
     families: "900+",
     seniors: "5,650",
     children: "220+",
-    volunteers: "241+",
+    volunteers: "200+",
     years: "27+",
   },
 } as const;
