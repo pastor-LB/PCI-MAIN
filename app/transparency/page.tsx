@@ -51,12 +51,12 @@ export default function TransparencyPage() {
             <p className="text-lg font-bold text-brand-charcoal">501(c)(3) Nonprofit</p>
           </Card>
           <Card>
-            <p className="text-sm font-semibold text-brand-gray">Founded</p>
+            <p className="text-sm font-semibold text-brand-gray">Serving Bridgeport Since</p>
             <p className="text-lg font-bold text-brand-charcoal">{SITE.founded}</p>
           </Card>
           <Card>
             <p className="text-sm font-semibold text-brand-gray">Incorporated</p>
-            <p className="text-lg font-bold text-brand-charcoal">State of Connecticut</p>
+            <p className="text-lg font-bold text-brand-charcoal">2003, State of Connecticut</p>
           </Card>
         </div>
       </Section>
