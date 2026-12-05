@@ -73,6 +73,7 @@ export const FOOTER_QUICK_LINKS = [
   { label: "Volunteer", href: "/volunteer" },
   { label: "Donate", href: "/donate" },
   { label: "Programs", href: "/programs" },
+  { label: "Transparency", href: "/transparency" },
   { label: "News & Stories", href: "/news" },
   { label: "Contact", href: "/contact" },
 ] as const;
