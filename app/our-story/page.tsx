@@ -25,6 +25,7 @@ const breadcrumbItems = [
 
 const milestones = [
   { year: "1999", title: "A Partnership is Born", description: "Bishop Jean Williams asks her daughter, Mary Green, for help feeding hungry families in Bridgeport.", icon: HeartHandshake },
+  { year: "2003", title: "Officially Incorporated", description: "Park City Initiative is officially incorporated in the State of Connecticut.", icon: ShieldCheck },
   { year: "2003", title: "Metro Kidz Mobile Outreach Launches", description: "Mobile outreach begins serving 500+ children weekly across the city.", icon: Truck },
   { year: "2004", title: "Access to Recovery Provider", description: "PCI becomes an Access to Recovery provider, and United Way funding begins.", icon: HandCoins },
   { year: "2007", title: "Capacity-Building Grant", description: "PCI receives a $10,000 capacity-building grant from the City of Bridgeport.", icon: Coins },
