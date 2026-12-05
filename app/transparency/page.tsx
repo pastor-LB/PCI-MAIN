@@ -15,9 +15,6 @@ export const metadata: Metadata = generatePageMetadata({
   path: "/transparency",
 });
 
-// Hidden from search until placeholder figures are replaced with real data.
-metadata.robots = { index: false, follow: false };
-
 const breadcrumbItems = [
   { name: "Home", href: "/" },
   { name: "Transparency", href: "/transparency" },
@@ -91,29 +88,50 @@ export default function TransparencyPage() {
           </p>
         </div>
 
-        <div className="mx-auto mt-10 max-w-2xl overflow-x-auto">
+        <div className="mx-auto mt-12 max-w-2xl text-center">
+          <h2 className="font-heading text-2xl font-semibold text-brand-purple">2025 Expenses</h2>
+          <p className="mt-3 text-brand-charcoal">
+            <span className="font-heading text-4xl font-bold text-brand-gold-dark">93%</span>
+            <br />
+            of every dollar we spent in 2025 went directly to programs serving Bridgeport families.
+          </p>
+        </div>
+
+        <div className="mx-auto mt-8 max-w-2xl overflow-x-auto">
           <table className="w-full border-collapse overflow-hidden rounded-xl shadow-sm">
             <thead className="bg-brand-purple text-white">
               <tr>
                 <th className="px-4 py-3 text-left text-sm">Category</th>
-                <th className="px-4 py-3 text-left text-sm">2025 (Placeholder)</th>
+                <th className="px-4 py-3 text-right text-sm">2025</th>
+                <th className="px-4 py-3 text-right text-sm">% of Total</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-brand-gray/20 bg-white">
               <tr>
-                <td className="px-4 py-3 text-sm text-brand-gray">Program Expenses</td>
-                <td className="px-4 py-3 text-sm text-brand-gray">— TBD —</td>
+                <td className="px-4 py-3 text-sm text-brand-charcoal">Program Services</td>
+                <td className="px-4 py-3 text-right text-sm font-semibold text-brand-charcoal">$1,096,101</td>
+                <td className="px-4 py-3 text-right text-sm text-brand-gray">93.2%</td>
               </tr>
               <tr>
-                <td className="px-4 py-3 text-sm text-brand-gray">Administrative Expenses</td>
-                <td className="px-4 py-3 text-sm text-brand-gray">— TBD —</td>
+                <td className="px-4 py-3 text-sm text-brand-charcoal">Management & General (Administrative)</td>
+                <td className="px-4 py-3 text-right text-sm font-semibold text-brand-charcoal">$70,036</td>
+                <td className="px-4 py-3 text-right text-sm text-brand-gray">6.0%</td>
               </tr>
               <tr>
-                <td className="px-4 py-3 text-sm text-brand-gray">Fundraising Expenses</td>
-                <td className="px-4 py-3 text-sm text-brand-gray">— TBD —</td>
+                <td className="px-4 py-3 text-sm text-brand-charcoal">Fundraising</td>
+                <td className="px-4 py-3 text-right text-sm font-semibold text-brand-charcoal">$10,486</td>
+                <td className="px-4 py-3 text-right text-sm text-brand-gray">0.9%</td>
+              </tr>
+              <tr className="bg-brand-cream">
+                <td className="px-4 py-3 text-sm font-bold text-brand-charcoal">Total Expenses</td>
+                <td className="px-4 py-3 text-right text-sm font-bold text-brand-charcoal">$1,176,623</td>
+                <td className="px-4 py-3 text-right text-sm font-bold text-brand-charcoal">100%</td>
               </tr>
             </tbody>
           </table>
+          <p className="mt-3 text-center text-xs text-brand-gray">
+            Source: IRS Form 990 for 2025, Part IX (Statement of Functional Expenses).
+          </p>
         </div>
 
         <p className="mt-6 text-center text-sm text-brand-gray">
