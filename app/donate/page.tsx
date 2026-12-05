@@ -9,6 +9,7 @@ import Card from "@/components/ui/Card";
 import DonatePanel from "@/components/sections/DonatePanel";
 import { ShieldCheck } from "lucide-react";
 import LegacyBanner from "@/components/sections/LegacyBanner";
+import CandidSeal from "@/components/ui/CandidSeal";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Donate to Park City Initiative | Support Bridgeport Families | 501(c)(3) Tax-Deductible",
@@ -64,6 +65,10 @@ export default function DonatePage() {
           Donations are processed securely through Zeffy, a donation platform built for
           nonprofits, so 100% of your gift goes to Park City Initiative.
         </p>
+        <div className="mt-6 flex flex-col items-center gap-2 text-center">
+          <CandidSeal size={96} />
+          <p className="text-xs text-brand-gray">Candid 2026 Silver Seal of Transparency</p>
+        </div>
         <div className="mx-auto mt-8 max-w-2xl overflow-hidden rounded-2xl shadow-lg">
           <iframe
             title="Donate to Park City Initiative"
