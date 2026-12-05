@@ -6,6 +6,7 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import PageHero from "@/components/sections/PageHero";
 import Section from "@/components/ui/Section";
 import Card from "@/components/ui/Card";
+import CandidSeal, { CANDID_PROFILE_URL } from "@/components/ui/CandidSeal";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Financial Transparency & Annual Report",
@@ -80,12 +81,13 @@ export default function TransparencyPage() {
 
       <Section background="white">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm text-brand-gray">
+          <CandidSeal size={120} />
+          <p className="mt-4 text-sm text-brand-gray">
             View our full nonprofit profile on{" "}
-            <a href="#" className="font-semibold text-brand-purple underline">
-              Candid / GuideStar
-            </a>{" "}
-            (link placeholder).
+            <a href={CANDID_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-purple underline">
+              Candid
+            </a>
+            .
           </p>
         </div>
 
