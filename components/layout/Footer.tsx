@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { SITE, FOOTER_QUICK_LINKS, FOOTER_PROGRAM_LINKS } from "@/lib/constants";
 import NewsletterForm from "@/components/forms/NewsletterForm";
+import CandidSeal from "@/components/ui/CandidSeal";
 
 function FacebookIcon() {
   return (
@@ -83,6 +84,12 @@ export default function Footer() {
             >
               <YouTubeIcon />
             </a>
+          </div>
+          <div className="mt-6 flex items-center gap-3">
+            <CandidSeal size={80} />
+            <p className="text-xs text-white/70">
+              Proud recipient of Candid&apos;s 2026 Silver Seal of Transparency
+            </p>
           </div>
         </div>
 
