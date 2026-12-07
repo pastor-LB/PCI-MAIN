@@ -35,6 +35,17 @@ const breadcrumbItems = [
   { name: "One Meal", href: "/one-meal" },
 ];
 
+const resourceServices = [
+  "Nutrition Classes",
+  "Financial Literacy",
+  "Neighborhood Clinic",
+  "College & Career Services",
+  "Mental Health Services",
+  "Family Support Groups",
+  "Youth Leadership Development",
+  "Addiction Recovery Services",
+];
+
 const marketSchedule = [
   { day: "Tuesdays", hours: "10:00 am – 2:00 pm" },
   { day: "Wednesdays", hours: "12:00 pm – 4:00 pm" },
@@ -131,17 +142,34 @@ export default function OneMealPage() {
                 <Store className="h-6 w-6 text-brand-purple" aria-hidden="true" />
               </span>
               <h2 className="font-heading text-2xl font-semibold text-brand-purple sm:text-3xl">
-                Community Market
+                One-Stop Shop Community Market
               </h2>
             </div>
-            <p className="mt-4 text-brand-gray">
-              Our market aims to provide a personalized shopping experience, offering a variety of fresh
-              produce and essential items to our neighbors in need. Our Community Market will provide a
-              one-stop experience that will include a variety of other community resources.
+            <p className="mt-3 font-heading text-lg italic text-brand-gold-dark">
+              More Than a Meal. A Path to Stability.
             </p>
-            <p className="mt-4 font-semibold text-brand-charcoal">
-              We believe that everyone deserves access to nutritious food, and our market is a step towards
-              ensuring that our community thrives with health and dignity.
+            <p className="mt-4 text-brand-gray">
+              Our One-Stop Shop Community Market offers a personalized shopping experience, providing fresh
+              produce, nutritious food, and essential items to our neighbors in need, in a welcoming
+              environment that honors the dignity of every family.
+            </p>
+            <p className="mt-4 text-brand-gray">
+              But we know that food is often only the first need. That&apos;s why our Resource Department
+              works hand in hand with the Market, connecting families to the support they need to move beyond
+              making ends meet, all under one roof:
+            </p>
+            <ul className="mt-4 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
+              {resourceServices.map((service) => (
+                <li key={service} className="flex min-w-0 items-center gap-2 text-sm text-brand-charcoal">
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-brand-gold" aria-hidden="true" />
+                  {service}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 font-semibold text-brand-charcoal">
+              We believe that everyone deserves access to nutritious food and the resources to thrive. Our
+              One-Stop Shop Community Market is a step toward ensuring that our community thrives with health
+              and dignity.
             </p>
           </div>
           <div className="bg-brand-purple p-6 text-white sm:p-8 lg:col-span-8">
@@ -304,7 +332,7 @@ export default function OneMealPage() {
       <Section background="white" id="request-help">
         <div className="grid gap-10 lg:grid-cols-2">
           <Card borderColor="gold">
-            <h3 className="text-lg font-semibold text-brand-charcoal">Visit the Community Market</h3>
+            <h3 className="text-lg font-semibold text-brand-charcoal">Visit the One-Stop Shop Community Market</h3>
             <ul className="mt-4 space-y-2 text-sm text-brand-gray">
               <li>New shopper sign-up: Mondays, 10:00 am – 2:00 pm</li>
               <li>{SITE.address.full}</li>
