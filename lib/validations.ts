@@ -25,7 +25,12 @@ export const volunteerSchema = z.object({
   lastName: z.string().min(1, "Last name is required"),
   email: z.string().email("Enter a valid email"),
   phone: z.string().min(10, "Enter a valid phone number"),
-  ageRange: z.string().min(1, "Age range is required"),
+  street: z.string().min(1, "Street address is required"),
+  street2: z.string().optional().or(z.literal("")),
+  city: z.string().min(1, "City is required"),
+  state: z.string().min(1, "State is required"),
+  zip: z.string().regex(/^\d{5}(-\d{4})?$/, "Enter a valid ZIP code"),
+  birthDate: z.string().min(1, "Birth date is required"),
   interests: z.array(z.string(), { error: "Select at least one area of interest" }).min(1, "Select at least one area of interest"),
   availability: z.array(z.string(), { error: "Select at least one availability option" }).min(1, "Select at least one availability option"),
   volunteeredBefore: z.enum(["yes", "no"], {
@@ -35,9 +40,14 @@ export const volunteerSchema = z.object({
     .string()
     .min(50, "Please tell us a bit more (at least 50 characters)")
     .max(1000, "Please keep this under 1000 characters"),
-  emergencyContactName: z.string().optional().or(z.literal("")),
-  emergencyContactPhone: z.string().optional().or(z.literal("")),
-  hearAboutUs: z.string().optional().or(z.literal("")),
+  skills: z.string().min(1, "Please list any special skills (or write \"None\")").max(1000, "Please keep this under 1000 characters"),
+  referenceName: z.string().min(1, "Reference name is required"),
+  referencePhone: z.string().min(10, "Enter a valid phone number"),
+  emergencyContactFirstName: z.string().min(1, "Emergency contact first name is required"),
+  emergencyContactLastName: z.string().min(1, "Emergency contact last name is required"),
+  emergencyContactPhone: z.string().min(10, "Enter a valid phone number"),
+  hearAboutUs: z.string().min(1, "Please tell us how you heard about us"),
+  agreeToRelease: z.literal(true, { error: "You must agree to the release to submit" }),
   honeypot: z.string().max(0).optional().or(z.literal("")),
 });
 
