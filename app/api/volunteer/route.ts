@@ -44,5 +44,26 @@ export async function POST(request: Request) {
     console.log("New volunteer application (no RESEND_API_KEY configured):", parsed.data);
   }
 
+  // Also add the application as a row in the Volunteer Applications Google Sheet.
+  const sheetUrl = process.env.SHEETS_WEBHOOK_URL;
+  if (sheetUrl) {
+    try {
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      const { honeypot, ...application } = parsed.data;
+      const res = await fetch(sheetUrl, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ ...application, submittedAt: new Date().toISOString() }),
+        redirect: "follow",
+      });
+      const text = await res.text();
+      if (!res.ok || !text.includes('"ok":true')) {
+        console.error("Google Sheet rejected volunteer application", res.status, text.slice(0, 200));
+      }
+    } catch (error) {
+      console.error("Google Sheet update failed", error);
+    }
+  }
+
   return NextResponse.json({ success: true });
 }
