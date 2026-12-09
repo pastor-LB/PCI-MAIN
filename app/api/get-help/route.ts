@@ -53,5 +53,26 @@ export async function POST(request: Request) {
     console.log("New Get Help request (no RESEND_API_KEY configured):", parsed.data);
   }
 
+  // Also add the request as a row in the PCI Help Requests Google Sheet.
+  const sheetUrl = process.env.SHEETS_WEBHOOK_URL;
+  if (sheetUrl) {
+    try {
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      const { honeypot, ...helpRequest } = parsed.data;
+      const res = await fetch(sheetUrl, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ ...helpRequest, form: "help", submittedAt: new Date().toISOString() }),
+        redirect: "follow",
+      });
+      const text = await res.text();
+      if (!res.ok || !text.includes('"ok":true')) {
+        console.error("Google Sheet rejected help request", res.status, text.slice(0, 200));
+      }
+    } catch (error) {
+      console.error("Google Sheet update failed", error);
+    }
+  }
+
   return NextResponse.json({ success: true });
 }
