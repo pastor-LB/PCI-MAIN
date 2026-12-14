@@ -135,7 +135,7 @@ export default function OneChildPage() {
             { src: "/images/one-child/kidz-1.jpg", alt: "Park City Kidz Mobile gathering children for an outdoor lesson in the neighborhood", pos: "center" },
             { src: "/images/one-child/kidz-2.jpg", alt: "Youth laughing as they stretch homemade slime during a hands-on activity", pos: "center 30%" },
             { src: "/images/one-child/kidz-3.jpg", alt: "Volunteers handing out gift bags to a Park City Kidz participant", pos: "center" },
-            { src: "/images/one-child/kidz-4.jpg", alt: "Children gathered in front of the colorful Dream bus at a park", pos: "center 45%" },
+            { src: "/images/one-child/kidz-7.jpg", alt: "Children sitting on a tarp in the park cheering on a blindfolded girl playing a spoon-and-basket game with a counselor", pos: "center 30%" },
             { src: "/images/one-child/kidz-5.jpg", alt: "Two girls using straws to move candy in a game during summer camp", pos: "center" },
             { src: "/images/one-child/kidz-6.jpg", alt: "Three smiling boys in Park City Kidz shirts at a community event", pos: "center 35%" },
           ].map((img, index) => (
@@ -160,8 +160,8 @@ export default function OneChildPage() {
             $50 helps send a child to five nights of overnight camp.
           </p>
           <div className="mt-6">
-            <Button href="/donate?amount=25" variant="gold" size="lg">
-              Sponsor a Camper — $25
+            <Button href="/donate?amount=50" variant="gold" size="lg">
+              Sponsor a Camper — $50
             </Button>
           </div>
         </div>
