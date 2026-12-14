@@ -193,6 +193,18 @@ export default function GetHelpForm() {
         <textarea id="notes" rows={3} maxLength={500} className={inputClass} {...register("notes")} />
       </div>
 
+      <label className="flex items-start gap-3 rounded-lg border border-brand-gray/30 p-4 text-sm text-brand-charcoal">
+        <input type="checkbox" className="mt-0.5 rounded text-brand-purple focus:ring-brand-gold" {...register("smsConsent")} />
+        <span>
+          <span className="font-semibold">Yes, text me</span> about emergency closings, upcoming events, and
+          available resources from Park City Initiative at the phone number above.
+          <span className="mt-1 block text-xs text-brand-gray">
+            Optional. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out or HELP for
+            help. You do not need to agree to texts to receive help.
+          </span>
+        </span>
+      </label>
+
       <button
         type="submit"
         disabled={isSubmitting}
