@@ -157,7 +157,7 @@ export default function OneChildPage() {
         <div className="text-center">
           <h2 className="font-heading text-2xl font-semibold text-white">Sponsor a Camper</h2>
           <p className="mt-2 text-white/80">
-            $25 sends a child to S.C.A.M.P. summer camp for a full week.
+            $50 helps send a child to five nights of overnight camp.
           </p>
           <div className="mt-6">
             <Button href="/donate?amount=25" variant="gold" size="lg">
