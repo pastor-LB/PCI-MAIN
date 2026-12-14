@@ -15,6 +15,7 @@ export const getHelpSchema = z.object({
   }),
   bestTime: z.string().optional().or(z.literal("")),
   notes: z.string().max(500, "Notes must be 500 characters or fewer").optional().or(z.literal("")),
+  smsConsent: z.boolean().optional(),
   honeypot: z.string().max(0).optional().or(z.literal("")),
 });
 
