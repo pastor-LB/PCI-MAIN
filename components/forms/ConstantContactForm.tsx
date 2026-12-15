@@ -21,6 +21,11 @@ export default function ConstantContactForm() {
     window._ctct_m = CTCT_ACCOUNT;
     // Load (or re-run) Constant Contact's widget so it fills in the form,
     // including after moving between pages without a full page load.
+    // Constant Contact's widget only draws forms the first time it loads, so
+    // clear it out first; otherwise the form is blank when a visitor comes
+    // back to this page from another one.
+    Reflect.deleteProperty(window, "SignUpFormWidget");
+    Reflect.deleteProperty(window, "ctctOnLoadCallback");
     document.getElementById("signupScript")?.remove();
     const script = document.createElement("script");
     script.id = "signupScript";
