@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { SITE, FOOTER_QUICK_LINKS, FOOTER_PROGRAM_LINKS } from "@/lib/constants";
 import CandidSeal from "@/components/ui/CandidSeal";
+import NewsletterLink from "@/components/ui/NewsletterLink";
 
 function FacebookIcon() {
   return (
@@ -139,12 +140,9 @@ export default function Footer() {
             </li>
           </ul>
           <div className="mt-4">
-            <Link
-              href="/#newsletter"
-              className="inline-block rounded-lg bg-brand-gold px-5 py-2.5 text-sm font-bold uppercase tracking-wide text-brand-purple-dark hover:bg-brand-gold-light"
-            >
+            <NewsletterLink className="inline-block rounded-lg bg-brand-gold px-5 py-2.5 text-sm font-bold uppercase tracking-wide text-brand-purple-dark hover:bg-brand-gold-light">
               Subscribe to Our Newsletter
-            </Link>
+            </NewsletterLink>
           </div>
         </div>
       </div>
