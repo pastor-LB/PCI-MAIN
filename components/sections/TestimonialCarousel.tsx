@@ -6,28 +6,9 @@ import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import Section from "@/components/ui/Section";
 
-// TODO: PLACEHOLDER testimonials — replace with real community voices.
-// BUG-015: Interview 3 real community members, replace Maria S., Darnell W., Pat R. with actual names + quotes.
-const testimonials = [
-  {
-    quote:
-      "When I lost my job, the food pantry made sure my kids never went without dinner. I'll never forget that kindness.",
-    name: "Maria S.",
-    role: "Community Market Guest",
-  },
-  {
-    quote:
-      "Summer camp gave my son somewhere safe and fun to go all summer, and he came home talking about his goals for the first time.",
-    name: "Darnell W.",
-    role: "Parent, Summer Camp Family",
-  },
-  {
-    quote:
-      "Volunteering at PCI changed how I see my own neighborhood. We're not just handing out food — we're building relationships.",
-    name: "Pat R.",
-    role: "PCI Volunteer",
-  },
-];
+// Real comments from the PCI Shopper Feedback sheet, only from people who checked "OK to share".
+// Add each one like this: { quote: "...", name: "First name", role: "Community Market Shopper" },
+const testimonials: { quote: string; name: string; role: string }[] = [];
 
 export default function TestimonialCarousel({ compact = false }: { compact?: boolean }) {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
@@ -66,6 +47,8 @@ export default function TestimonialCarousel({ compact = false }: { compact?: boo
         onMouseEnter={() => setIsHovering(true)}
         onMouseLeave={() => setIsHovering(false)}
       >
+        {testimonials.length > 0 ? (
+        <>
         <div className="overflow-hidden" ref={emblaRef}>
           <div className="flex">
             {testimonials.map((t) => (
@@ -123,8 +106,16 @@ export default function TestimonialCarousel({ compact = false }: { compact?: boo
           </button>
         </div>
 
+        </>
+        ) : (
+          <p className="mx-auto max-w-2xl text-center text-brand-gray">
+            Have you shopped at our Community Market, volunteered, or joined one of our programs? We would love
+            to hear about your experience.
+          </p>
+        )}
+
         <div className="mt-6 text-center">
-          <Link href="/contact" className="font-semibold text-brand-purple hover:text-brand-gold">
+          <Link href="/feedback" className="font-semibold text-brand-purple hover:text-brand-gold">
             Share Your Story →
           </Link>
         </div>

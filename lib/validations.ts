@@ -75,3 +75,17 @@ export const newsletterSchema = z.object({
 });
 
 export type NewsletterFormData = z.infer<typeof newsletterSchema>;
+
+export const feedbackSchema = z.object({
+  firstName: z.string().max(50, "Please keep this under 50 characters").optional().or(z.literal("")),
+  visitDate: z.string().optional().or(z.literal("")),
+  rating: z.enum(["1", "2", "3", "4", "5"], { message: "Please choose a rating" }),
+  comment: z
+    .string()
+    .min(1, "Please tell us about your experience")
+    .max(1000, "Please keep this under 1000 characters"),
+  okToShare: z.boolean().optional(),
+  honeypot: z.string().max(0).optional().or(z.literal("")),
+});
+
+export type FeedbackFormData = z.infer<typeof feedbackSchema>;
