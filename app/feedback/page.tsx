@@ -7,7 +7,7 @@ import Section from "@/components/ui/Section";
 import FeedbackForm from "@/components/forms/FeedbackForm";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Share Your Feedback | Park City Initiative",
+  title: "Share Your Feedback",
   description:
     "Tell us about your visit to the Bishop Jean Williams Community Market or any Park City Initiative program. Your feedback helps us serve Bridgeport better.",
   path: "/feedback",
