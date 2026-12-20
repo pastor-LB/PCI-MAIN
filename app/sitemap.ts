@@ -11,6 +11,7 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "/one-child", priority: 0.8, changeFrequency: "monthly" },
   { path: "/one-block", priority: 0.8, changeFrequency: "monthly" },
   { path: "/volunteer", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/feedback", priority: 0.5, changeFrequency: "monthly" },
   { path: "/walk-a-thon", priority: 0.8, changeFrequency: "weekly" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly" },
   { path: "/our-story", priority: 0.7, changeFrequency: "monthly" },
