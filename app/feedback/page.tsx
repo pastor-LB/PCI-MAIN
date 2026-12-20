@@ -22,8 +22,8 @@ export default function FeedbackPage() {
   return (
     <>
       <PageHero
-        title="How Did We Do?"
-        subtitle="Your feedback helps us make the Community Market and all of our programs better for every neighbor."
+        title="How Did We Do? · ¿Cómo lo hicimos?"
+        subtitle="Your feedback helps us make the Community Market and all of our programs better for every neighbor. · Sus comentarios nos ayudan a mejorar el Mercado Comunitario y todos nuestros programas para cada vecino."
       />
       <Breadcrumbs items={breadcrumbItems} />
 
@@ -36,6 +36,9 @@ export default function FeedbackPage() {
               {SITE.phoneDisplay}
             </a>
             .
+          </p>
+          <p lang="es" className="mt-1 text-center text-sm italic text-brand-gray">
+            ¿Necesita ayuda o quiere hablar con alguien? Llámenos al {SITE.phoneDisplay}.
           </p>
         </div>
       </Section>
