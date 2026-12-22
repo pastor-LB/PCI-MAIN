@@ -38,6 +38,30 @@ export default function LegacyOfHopePage() {
       <PageHero title="2027 Legacy of Hope" subtitle="Become part of the legacy." tall />
 
       <Section background="white">
+        <div className="mx-auto mb-12 max-w-4xl">
+          <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
+            Watch: A Legacy of Hope
+          </h2>
+          <div className="mt-6 aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
+            <iframe
+              title="Park City Initiative: A Legacy of Hope"
+              src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?rel=0`}
+              className="h-full w-full"
+              style={{ border: 0 }}
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <div className="mt-6 text-center">
+            <a
+              href="#pledge"
+              className="inline-block rounded-full bg-brand-gold px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold-light"
+            >
+              Make Your Pledge
+            </a>
+          </div>
+        </div>
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-lg leading-relaxed text-brand-charcoal">
             For 27 years, Park City Initiative has served Bridgeport one meal, one child, and one
@@ -51,31 +75,6 @@ export default function LegacyOfHopePage() {
             </p>
             <p className="mt-2 font-heading text-5xl font-bold">$75,000</p>
             <p className="mt-3 text-white/85">Help us reach our goal of empowering families!</p>
-          </div>
-        </div>
-        <div className="mx-auto mt-12 max-w-4xl">
-          <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
-            Watch: A Legacy of Hope
-          </h2>
-          <div className="mt-6 aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
-            <iframe
-              title="Park City Initiative: A Legacy of Hope"
-              src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?rel=0`}
-              className="h-full w-full"
-              style={{ border: 0 }}
-              loading="lazy"
-              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            />
-          </div>
-          <div className="mt-6 text-center">
-            <a
-              href="#pledge"
-              className="inline-block rounded-full bg-brand-gold px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold-light"
-            >
-              Make Your Pledge
-            </a>
           </div>
         </div>
       </Section>
