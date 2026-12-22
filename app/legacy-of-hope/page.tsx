@@ -23,12 +23,45 @@ const monthly = [
 
 const oneTime = ["$600", "$500", "$400", "$300"];
 
+const YOUTUBE_ID = "4xBntz83rc8";
+
+const impact = [
+  { number: "1 Million", label: "meals distributed in 2025" },
+  { number: "5,650", label: "senior care boxes in 2026" },
+  { number: "670", label: "Thanksgiving Careboxes of Love in 2026" },
+  { number: "220", label: "children in our Life Skills program" },
+];
+
 export default function LegacyOfHopePage() {
   return (
     <>
       <PageHero title="2027 Legacy of Hope" subtitle="Become part of the legacy." tall />
 
       <Section background="white">
+        <div className="mx-auto mb-12 max-w-4xl">
+          <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
+            Watch: A Legacy of Hope
+          </h2>
+          <div className="mt-6 aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
+            <iframe
+              title="Park City Initiative: A Legacy of Hope"
+              src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?rel=0`}
+              className="h-full w-full"
+              style={{ border: 0 }}
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <div className="mt-6 text-center">
+            <a
+              href="#pledge"
+              className="inline-block rounded-full bg-brand-gold px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold-light"
+            >
+              Make Your Pledge
+            </a>
+          </div>
+        </div>
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-lg leading-relaxed text-brand-charcoal">
             For 27 years, Park City Initiative has served Bridgeport one meal, one child, and one
@@ -43,6 +76,20 @@ export default function LegacyOfHopePage() {
             <p className="mt-2 font-heading text-5xl font-bold">$75,000</p>
             <p className="mt-3 text-white/85">Help us reach our goal of empowering families!</p>
           </div>
+        </div>
+      </Section>
+
+      <Section background="purple">
+        <h2 className="text-center font-heading text-3xl font-semibold">
+          Help Us Continue to Provide
+        </h2>
+        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-4 md:grid-cols-4">
+          {impact.map(({ number, label }) => (
+            <div key={label} className="min-w-0 rounded-2xl bg-white px-4 py-6 text-center shadow-md">
+              <p className="font-heading text-3xl font-bold text-brand-purple sm:text-4xl">{number}</p>
+              <p className="mt-2 text-sm text-brand-charcoal">{label}</p>
+            </div>
+          ))}
         </div>
       </Section>
 
