@@ -3,40 +3,40 @@ import { generatePageMetadata } from "@/lib/metadata";
 import PageHero from "@/components/sections/PageHero";
 import Section from "@/components/ui/Section";
 import { Award, CalendarHeart, Gift, HeartHandshake } from "lucide-react";
-
+ 
 export const metadata: Metadata = generatePageMetadata({
   title: "2027 Legacy of Hope Giving Campaign",
   description:
     "Become part of the legacy. Help Park City Initiative reach its $75,000 goal to expand the One Stop Shop Community Market in Bridgeport, CT.",
   path: "/legacy-of-hope",
 });
-
+ 
 const ZEFFY_FORM = "legacy-of-hope-giving-campaign-2";
 const ZEFFY_URL = `https://www.zeffy.com/en-US/donation-form/${ZEFFY_FORM}`;
-
+ 
 const monthly = [
   { amount: "$50", year: "$600 for the year", note: "Join the 125 Legacy Builders whose $50 monthly pledges will reach our goal. Every pledge brings us closer!" },
   { amount: "$40", year: "$480 for the year" },
   { amount: "$30", year: "$360 for the year" },
   { amount: "$20", year: "$240 for the year" },
 ];
-
+ 
 const oneTime = ["$600", "$500", "$400", "$300"];
-
+ 
 const YOUTUBE_ID = "4xBntz83rc8";
-
+ 
 const impact = [
   { number: "1 Million", label: "meals distributed in 2025" },
   { number: "5,650", label: "senior care boxes in 2026" },
   { number: "670", label: "Thanksgiving Careboxes of Love in 2026" },
   { number: "220", label: "children in our Life Skills program" },
 ];
-
+ 
 export default function LegacyOfHopePage() {
   return (
     <>
       <PageHero title="2027 Legacy of Hope" subtitle="Become part of the legacy." />
-
+ 
       <Section background="white" padding="sm">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
@@ -63,7 +63,7 @@ export default function LegacyOfHopePage() {
           </div>
         </div>
       </Section>
-
+ 
       <Section background="cream" padding="sm" id="give" className="scroll-mt-20">
         <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
           Choose Your Gift
@@ -71,7 +71,7 @@ export default function LegacyOfHopePage() {
         <p className="mt-2 text-center text-brand-charcoal">
           Pick a monthly pledge or a one-time gift, then fill out the form to give.
         </p>
-        <div className="mx-auto mt-6 grid grid-cols-1 items-start gap-4 lg:gap-5 md:grid-cols-2 lg:grid-cols-[1fr_1fr_1.35fr] lg:grid-rows-[auto_auto_auto_1fr]">
+        <div className="mx-auto mt-6 grid grid-cols-1 items-start gap-4 lg:gap-5 md:grid-cols-2 lg:grid-cols-[1fr_1fr_1.35fr] lg:grid-rows-[auto_auto_1fr]">
           <div className="flex min-w-0 flex-col rounded-2xl bg-white p-6 shadow-md ring-2 ring-brand-gold sm:p-6">
             <CalendarHeart className="h-8 w-8 text-brand-gold" aria-hidden="true" />
             <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-purple">Monthly Pledge</h3>
@@ -118,7 +118,7 @@ export default function LegacyOfHopePage() {
           </div>
           <div
             id="pledge"
-            className="flex min-w-0 scroll-mt-24 flex-col rounded-2xl bg-white p-6 shadow-md sm:p-6 md:col-span-2 lg:col-span-1 lg:col-start-3 lg:row-span-4 lg:row-start-1 lg:p-6"
+            className="flex min-w-0 scroll-mt-24 flex-col rounded-2xl bg-white p-6 shadow-md sm:p-6 md:col-span-2 lg:col-span-1 lg:col-start-3 self-stretch lg:row-span-3 lg:row-start-1 lg:p-6"
           >
             <HeartHandshake className="h-8 w-8 text-brand-gold" aria-hidden="true" />
             <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-purple">Make Your Pledge</h3>
@@ -129,8 +129,7 @@ export default function LegacyOfHopePage() {
               <iframe
                 title="2027 Legacy of Hope pledge form"
                 src={`https://www.zeffy.com/embed/donation-form/${ZEFFY_FORM}`}
-                width="100%"
-                height="900"
+                className="block h-[660px] w-full lg:h-[620px]"
                 style={{ border: 0 }}
               />
             </div>
@@ -185,7 +184,7 @@ export default function LegacyOfHopePage() {
               entire community.
             </p>
           </div>
-          <div className="flex min-w-0 flex-col justify-center self-stretch rounded-2xl bg-white p-6 text-center shadow-md md:col-span-2">
+          <div className="flex min-w-0 flex-col justify-center self-stretch rounded-2xl bg-white p-6 text-center shadow-md md:col-span-2 lg:col-span-3">
             <h3 className="font-heading text-2xl font-semibold text-brand-purple">
               Help Us Continue to Provide
             </h3>
@@ -212,3 +211,4 @@ export default function LegacyOfHopePage() {
     </>
   );
 }
+ 
