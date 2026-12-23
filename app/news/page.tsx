@@ -6,19 +6,21 @@ import { SITE } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import PageHero from "@/components/sections/PageHero";
 import Section from "@/components/ui/Section";
-
+ 
 export const metadata: Metadata = generatePageMetadata({
   title: "News & Stories — Community Updates",
   description:
     "Latest news, volunteer spotlights, community stories, and impact updates from Park City Initiative in Bridgeport, CT.",
   path: "/news",
 });
-
+ 
 const breadcrumbItems = [
   { name: "Home", href: "/" },
   { name: "News & Stories", href: "/news" },
 ];
-
+ 
+const APPRECIATION_VIDEO_ID = "5j8rR75ZL0s";
+ 
 const newsArticles = [
   {
     slug: "volunteer-spotlight-june-2026",
@@ -51,7 +53,7 @@ const newsArticles = [
     imagePosition: "center 45%",
   },
 ];
-
+ 
 export default function NewsPage() {
   return (
     <>
@@ -65,7 +67,38 @@ export default function NewsPage() {
       />
       <PageHero title="News & Stories" />
       <Breadcrumbs items={breadcrumbItems} />
-
+ 
+      <Section background="cream" padding="sm" id="volunteer-appreciation" className="scroll-mt-20">
+        <div className="mx-auto grid max-w-4xl items-center gap-8 md:grid-cols-[320px_1fr] md:gap-12">
+          <div className="mx-auto aspect-[9/16] w-full max-w-[320px] overflow-hidden rounded-2xl bg-brand-purple shadow-xl">
+            <iframe
+              title="2026 Volunteer Appreciation video"
+              src={`https://www.youtube-nocookie.com/embed/${APPRECIATION_VIDEO_ID}?rel=0`}
+              className="h-full w-full"
+              style={{ border: 0 }}
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <div className="text-center md:text-left">
+            <h2 className="font-heading text-3xl font-semibold text-brand-purple sm:text-4xl">
+              2026 Volunteer Appreciation
+            </h2>
+            <p className="mt-4 text-lg leading-relaxed text-brand-charcoal">
+              To every volunteer who gave their time to Park City Initiative this year: thank you. You
+              help us serve Bridgeport one meal, one child, and one block at a time.
+            </p>
+            <Link
+              href="/volunteer"
+              className="mt-6 inline-block rounded-full bg-brand-gold-light px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold"
+            >
+              Become a Volunteer
+            </Link>
+          </div>
+        </div>
+      </Section>
+ 
       <Section background="white">
         <div className="mb-10">
           <p className="text-lg text-brand-gray">
@@ -73,7 +106,7 @@ export default function NewsPage() {
             community impact stories, program updates, and more.
           </p>
         </div>
-
+ 
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2 lg:grid-cols-3">
           {newsArticles.map((article) => (
             <Link
@@ -106,7 +139,7 @@ export default function NewsPage() {
           ))}
         </div>
       </Section>
-
+ 
       <Section background="purple" padding="md">
         <div className="flex flex-col items-center justify-center gap-6 text-center">
           <div>
@@ -125,3 +158,4 @@ export default function NewsPage() {
     </>
   );
 }
+ 
