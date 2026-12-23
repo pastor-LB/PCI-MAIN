@@ -1,4 +1,4 @@
-json
+
 {
   "redirects": [
     { "source": "/stories", "destination": "/news", "permanent": false },
