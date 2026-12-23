@@ -1,5 +1,8 @@
+json
 {
   "redirects": [
+    { "source": "/stories", "destination": "/news", "permanent": false },
+    { "source": "/stories/:slug*", "destination": "/news", "permanent": false },
     { "source": "/copy-of-what-we-do", "destination": "/our-impact", "permanent": true },
     { "source": "/ourstory", "destination": "/our-story", "permanent": true },
     { "source": "/onemeal", "destination": "/one-meal", "permanent": true },
