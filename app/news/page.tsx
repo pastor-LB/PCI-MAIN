@@ -23,14 +23,14 @@ const APPRECIATION_VIDEO_ID = "5j8rR75ZL0s";
  
 const newsArticles = [
   {
-    slug: "volunteer-spotlight-june-2026",
-    title: "Volunteer Spotlight: Building Community One Shift at a Time",
+    slug: "volunteer-spotlight-diane-chappell",
+    title: "Volunteer Spotlight: Diane Chappell Keeps Our Garden Growing",
     category: "Volunteer Spotlights",
-    date: "June 23, 2026",
+    date: "December 23, 2026",
     excerpt:
-      "Meet one of our dedicated volunteers and learn how they're making a difference in Bridgeport's food pantry.",
-    image: "/images/news/volunteer-spotlight.jpg",
-    imagePosition: "center 20%",
+      "With a passion for gardening, Diane plants, weeds, and harvests so families at our pantry can take home farm-fresh vegetables.",
+    image: "/images/news/diane-chappell-garden.jpg",
+    imagePosition: "center 15%",
   },
   {
     slug: "kidz-academy-summer-2026",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { generatePageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
@@ -17,24 +18,38 @@ const newsArticles: Record<
     content: string;
   }
 > = {
-  "volunteer-spotlight-june-2026": {
-    title: "Volunteer Spotlight: Building Community One Shift at a Time",
+  "volunteer-spotlight-diane-chappell": {
+    title: "Volunteer Spotlight: Diane Chappell Keeps Our Garden Growing",
     category: "Volunteer Spotlights",
-    date: "June 23, 2026",
-    image: "/images/news/volunteer-spotlight.jpg",
-    content: `<p>Meet one of our dedicated volunteers who has been serving at Park City Initiative's food pantry for the past two years. Their commitment to our mission demonstrates the heart of our community.</p>
+    date: "December 23, 2026",
+    image: "/images/news/diane-chappell-garden.jpg",
+    content: `<p class="text-xl leading-relaxed text-brand-charcoal">Diane Chappell volunteers at the pantry, but mostly she helps oversee the beds our pantry grows at the Green Village Initiative community farm.</p>
 
-<p>Every week, volunteers like this make a direct impact on the lives of families and seniors across Bridgeport. From sorting and packing nutritious food to connecting people with resources, volunteers are the backbone of everything we do.</p>
+<p>She has a passion for gardening and, most of all, for helping us with our beds at the farm. When no one is there to take care of the garden, Diane always makes sure seeds are planted, weeds are plucked, and crops are harvested.</p>
 
-<h3>What motivates you to volunteer?</h3>
+<p>Our pantry director is always happy to see her when she delivers the produce. She says it seems like just when we&rsquo;re running out, Diane shows up with enough for the families that shop at the pantry.</p>
 
-<p>"When I first came to the food pantry, I was looking for a way to give back. What I found was something bigger — a community of people who genuinely care about each other. It's not just about food; it's about dignity and connection."</p>
+<div class="mt-10 flex flex-col items-center gap-5 rounded-2xl bg-brand-cream p-6 text-center sm:flex-row sm:text-left">
+<img src="/images/news/diane-chappell.jpg" alt="Diane Chappell" class="h-32 w-32 shrink-0 rounded-full object-cover shadow-md" />
+<div>
+<p class="!mt-0 font-heading text-2xl font-bold text-brand-purple">Meet Diane</p>
+<p class="!mt-1">We asked Diane three questions about volunteering with PCI. Here is what she told us.</p>
+</div>
+</div>
 
-<h3>Your impact</h3>
+<h3>How did you start volunteering with PCI?</h3>
 
-<p>Last month alone, this volunteer contributed over 20 hours of service, helping to distribute more than 500 food packages. Multiplied across our 80+ active volunteers, that's nearly 4,000 hours of service and over 40,000 meals distributed monthly.</p>
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Pastor Mary reached out and asked for help.&rdquo;</blockquote>
 
-<p>If you're interested in joining our volunteer community, we'd love to meet you. Visit our volunteer page to learn about current opportunities and the difference you can make.</p>`,
+<h3>What keeps you coming back?</h3>
+
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Grateful for the blessings of having meals on my table and the opportunity to support my community with organic farm-fresh grown vegetables.&rdquo;</blockquote>
+
+<h3>Is there a moment you&rsquo;ll never forget?</h3>
+
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Special moments for me happen every week&hellip; seeing how many families the Bishop Jean Williams Community Market feeds on a weekly basis, and the annual Thanksgiving Holiday Baskets we give out every year.&rdquo;</blockquote>
+
+<p class="!mt-10 font-semibold text-brand-purple">Thank you, Diane, for all you grow for our community!</p>`,
   },
   "kidz-academy-summer-2026": {
     title: "Park City Kidz Afterschool and Summer Camp Programs: Where Learning Meets Growth",
@@ -144,6 +159,12 @@ export async function generateMetadata(
 
 export default async function NewsArticlePage(props: NewsArticlePageProps) {
   const params = await props.params;
+
+  // The June 2026 spotlight was replaced by this one.
+  if (params.slug === "volunteer-spotlight-june-2026") {
+    redirect("/news/volunteer-spotlight-diane-chappell");
+  }
+
   const article = newsArticles[params.slug];
 
   if (!article) {
