@@ -23,6 +23,16 @@ const APPRECIATION_VIDEO_ID = "5j8rR75ZL0s";
  
 const newsArticles = [
   {
+    slug: "volunteer-spotlight-diane-chappell",
+    title: "Volunteer Spotlight: Diane Chappell Keeps Our Garden Growing",
+    category: "Volunteer Spotlights",
+    date: "December 23, 2026",
+    excerpt:
+      "With a passion for gardening, Diane plants, weeds, and harvests so families at our pantry can take home farm-fresh vegetables.",
+    image: "/images/news/diane-chappell-garden.jpg",
+    imagePosition: "center 15%",
+  },
+  {
     slug: "volunteer-spotlight-june-2026",
     title: "Volunteer Spotlight: Building Community One Shift at a Time",
     category: "Volunteer Spotlights",

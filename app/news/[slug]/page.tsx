@@ -17,6 +17,39 @@ const newsArticles: Record<
     content: string;
   }
 > = {
+  "volunteer-spotlight-diane-chappell": {
+    title: "Volunteer Spotlight: Diane Chappell Keeps Our Garden Growing",
+    category: "Volunteer Spotlights",
+    date: "December 23, 2026",
+    image: "/images/news/diane-chappell-garden.jpg",
+    content: `<p class="text-xl leading-relaxed text-brand-charcoal">Diane Chappell volunteers at the pantry, but mostly she helps oversee the beds our pantry grows at the Green Village Initiative community farm.</p>
+
+<p>She has a passion for gardening and, most of all, for helping us with our beds at the farm. When no one is there to take care of the garden, Diane always makes sure seeds are planted, weeds are plucked, and crops are harvested.</p>
+
+<p>Our pantry director is always happy to see her when she delivers the produce. She says it seems like just when we&rsquo;re running out, Diane shows up with enough for the families that shop at the pantry.</p>
+
+<div class="mt-10 flex flex-col items-center gap-5 rounded-2xl bg-brand-cream p-6 text-center sm:flex-row sm:text-left">
+<img src="/images/news/diane-chappell.jpg" alt="Diane Chappell" class="h-32 w-32 shrink-0 rounded-full object-cover shadow-md" />
+<div>
+<p class="!mt-0 font-heading text-2xl font-bold text-brand-purple">Meet Diane</p>
+<p class="!mt-1">We asked Diane three questions about volunteering with PCI. Here is what she told us.</p>
+</div>
+</div>
+
+<h3>How did you start volunteering with PCI?</h3>
+
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Pastor Mary reached out and asked for help.&rdquo;</blockquote>
+
+<h3>What keeps you coming back?</h3>
+
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Grateful for the blessings of having meals on my table and the opportunity to support my community with organic farm-fresh grown vegetables.&rdquo;</blockquote>
+
+<h3>Is there a moment you&rsquo;ll never forget?</h3>
+
+<blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Special moments for me happen every week&hellip; seeing how many families the Bishop Jean Williams Community Market feeds on a weekly basis, and the annual Thanksgiving Holiday Baskets we give out every year.&rdquo;</blockquote>
+
+<p class="!mt-10 font-semibold text-brand-purple">Thank you, Diane, for all you grow for our community!</p>`,
+  },
   "volunteer-spotlight-june-2026": {
     title: "Volunteer Spotlight: Building Community One Shift at a Time",
     category: "Volunteer Spotlights",
