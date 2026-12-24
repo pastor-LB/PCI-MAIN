@@ -33,6 +33,16 @@ const newsArticles = [
     imagePosition: "center 15%",
   },
   {
+    slug: "volunteer-spotlight-june-2026",
+    title: "Volunteer Spotlight: Building Community One Shift at a Time",
+    category: "Volunteer Spotlights",
+    date: "June 23, 2026",
+    excerpt:
+      "Meet one of our dedicated volunteers and learn how they're making a difference in Bridgeport's food pantry.",
+    image: "/images/news/volunteer-spotlight.jpg",
+    imagePosition: "center 20%",
+  },
+  {
     slug: "kidz-academy-summer-2026",
     title: "Park City Kidz Afterschool and Summer Camp Programs: Where Learning Meets Growth",
     category: "Program Updates",

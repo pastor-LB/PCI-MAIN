@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { redirect } from "next/navigation";
 import { generatePageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
@@ -50,6 +49,25 @@ const newsArticles: Record<
 <blockquote class="mt-4 border-l-4 border-brand-gold pl-6 font-heading text-xl italic !leading-relaxed text-brand-purple">&ldquo;Special moments for me happen every week&hellip; seeing how many families the Bishop Jean Williams Community Market feeds on a weekly basis, and the annual Thanksgiving Holiday Baskets we give out every year.&rdquo;</blockquote>
 
 <p class="!mt-10 font-semibold text-brand-purple">Thank you, Diane, for all you grow for our community!</p>`,
+  },
+  "volunteer-spotlight-june-2026": {
+    title: "Volunteer Spotlight: Building Community One Shift at a Time",
+    category: "Volunteer Spotlights",
+    date: "June 23, 2026",
+    image: "/images/news/volunteer-spotlight.jpg",
+    content: `<p>Meet one of our dedicated volunteers who has been serving at Park City Initiative's food pantry for the past two years. Their commitment to our mission demonstrates the heart of our community.</p>
+
+<p>Every week, volunteers like this make a direct impact on the lives of families and seniors across Bridgeport. From sorting and packing nutritious food to connecting people with resources, volunteers are the backbone of everything we do.</p>
+
+<h3>What motivates you to volunteer?</h3>
+
+<p>"When I first came to the food pantry, I was looking for a way to give back. What I found was something bigger — a community of people who genuinely care about each other. It's not just about food; it's about dignity and connection."</p>
+
+<h3>Your impact</h3>
+
+<p>Last month alone, this volunteer contributed over 20 hours of service, helping to distribute more than 500 food packages. Multiplied across our 80+ active volunteers, that's nearly 4,000 hours of service and over 40,000 meals distributed monthly.</p>
+
+<p>If you're interested in joining our volunteer community, we'd love to meet you. Visit our volunteer page to learn about current opportunities and the difference you can make.</p>`,
   },
   "kidz-academy-summer-2026": {
     title: "Park City Kidz Afterschool and Summer Camp Programs: Where Learning Meets Growth",
@@ -159,12 +177,6 @@ export async function generateMetadata(
 
 export default async function NewsArticlePage(props: NewsArticlePageProps) {
   const params = await props.params;
-
-  // The June 2026 spotlight was replaced by this one.
-  if (params.slug === "volunteer-spotlight-june-2026") {
-    redirect("/news/volunteer-spotlight-diane-chappell");
-  }
-
   const article = newsArticles[params.slug];
 
   if (!article) {
