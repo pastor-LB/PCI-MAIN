@@ -38,7 +38,7 @@ const newsArticles = [
     category: "Volunteer Spotlights",
     date: "June 23, 2026",
     excerpt:
-      "Meet one of our dedicated volunteers and learn how they're making a difference in Bridgeport's food pantry.",
+      "Meet two of our dedicated volunteers and learn how they're making a difference in Bridgeport's food pantry.",
     image: "/images/news/volunteer-spotlight.jpg",
     imagePosition: "center 20%",
   },
