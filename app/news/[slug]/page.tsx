@@ -53,7 +53,7 @@ const newsArticles: Record<
   "volunteer-spotlight-june-2026": {
     title: "Volunteer Spotlight: Building Community One Shift at a Time",
     category: "Volunteer Spotlights",
-    date: "June 23, 2026",
+    date: "December 2026",
     image: "/images/news/volunteer-spotlight.jpg",
     content: `<p>Meet two of our dedicated volunteers who served at the annual Thanksgiving Box of Love giveaway. Their commitment to our mission demonstrates the heart of our community.</p>
 

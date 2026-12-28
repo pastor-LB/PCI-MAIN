@@ -36,7 +36,7 @@ const newsArticles = [
     slug: "volunteer-spotlight-june-2026",
     title: "Volunteer Spotlight: Building Community One Shift at a Time",
     category: "Volunteer Spotlights",
-    date: "June 23, 2026",
+    date: "December 2026",
     excerpt:
       "Meet two of our dedicated volunteers and learn how they're making a difference in Bridgeport's food pantry.",
     image: "/images/news/volunteer-spotlight.jpg",
