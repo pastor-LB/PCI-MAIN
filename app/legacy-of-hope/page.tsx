@@ -33,7 +33,7 @@ export default function LegacyOfHopePage() {
           <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
             Watch: A Legacy of Hope
           </h2>
-          <div className="mt-6 grid grid-cols-1 items-center gap-6 lg:grid-cols-2 lg:gap-8">
+          <div className="mt-6 grid grid-cols-1 items-center gap-6 md:grid-cols-2 lg:gap-8">
             <div className="aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
               <iframe
                 title="Park City Initiative: A Legacy of Hope"
