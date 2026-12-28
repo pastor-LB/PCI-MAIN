@@ -55,17 +55,15 @@ const newsArticles: Record<
     category: "Volunteer Spotlights",
     date: "June 23, 2026",
     image: "/images/news/volunteer-spotlight.jpg",
-    content: `<p>Meet one of our dedicated volunteers who has been serving at Park City Initiative's food pantry for the past two years. Their commitment to our mission demonstrates the heart of our community.</p>
+    content: `<p>Meet two of our dedicated volunteers who served at the annual Thanksgiving Box of Love giveaway. Their commitment to our mission demonstrates the heart of our community.</p>
 
-<p>Every week, volunteers like this make a direct impact on the lives of families and seniors across Bridgeport. From sorting and packing nutritious food to connecting people with resources, volunteers are the backbone of everything we do.</p>
+<p>Every week, volunteers like these make a direct impact on the lives of families and seniors across Bridgeport. From sorting and packing nutritious food to connecting people with resources, volunteers are the backbone of everything we do.</p>
 
 <h3>What motivates you to volunteer?</h3>
 
-<p>"When I first came to the food pantry, I was looking for a way to give back. What I found was something bigger — a community of people who genuinely care about each other. It's not just about food; it's about dignity and connection."</p>
+<p><strong>Kayla:</strong> "I’ve always loved helping people and seeing how even the smallest act of kindness can change someone’s day, week, or even their life. Being able to come together and provide a Thanksgiving meal, knowing it could lift a weight off someone’s shoulders, was such a heartwarming experience. What may seem like a little help to us could mean the world to someone else, and I’m grateful that God allowed us to be a part of that."</p>
 
-<h3>Your impact</h3>
-
-<p>Last month alone, this volunteer contributed over 20 hours of service, helping to distribute more than 500 food packages. Multiplied across our 80+ active volunteers, that's nearly 4,000 hours of service and over 40,000 meals distributed monthly.</p>
+<p><strong>Sakiya:</strong> "I love volunteering at the food pantry because it gives me the opportunity to intentionally serve others in my community. Every day, we pass thousands of people we may never get the chance to meet, but behind every car and every home is a real person and a real family with their own story. Knowing that I can make even a small difference in a stranger’s life is something I truly value. I learned the importance of serving others through the food pantry when I was just 10 years old, and I feel blessed to still be able to give back in any capacity. Whether it’s a meaningful conversation or simply a brief moment of helping someone, I’m grateful for every opportunity to serve."</p>
 
 <p>If you're interested in joining our volunteer community, we'd love to meet you. Visit our volunteer page to learn about current opportunities and the difference you can make.</p>`,
   },
