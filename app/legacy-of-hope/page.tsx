@@ -30,20 +30,22 @@ export default function LegacyOfHopePage() {
  
       <Section background="white" padding="sm">
         <div className="mx-auto max-w-6xl">
-          <h2 className="text-center font-heading text-3xl font-semibold text-brand-purple">
-            Watch: A Legacy of Hope
-          </h2>
-          <div className="mt-6 grid grid-cols-1 items-center gap-6 md:grid-cols-2 lg:gap-8">
-            <div className="aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
-              <iframe
-                title="Park City Initiative: A Legacy of Hope"
-                src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?rel=0`}
-                className="h-full w-full"
-                style={{ border: 0 }}
-                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
+          <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-2 lg:gap-8">
+            <div className="min-w-0">
+              <h2 className="text-center font-heading text-2xl font-semibold text-brand-purple lg:text-3xl">
+                Watch: A Legacy of Hope
+              </h2>
+              <div className="mt-4 aspect-video w-full overflow-hidden rounded-2xl shadow-lg">
+                <iframe
+                  title="Park City Initiative: A Legacy of Hope"
+                  src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?rel=0`}
+                  className="h-full w-full"
+                  style={{ border: 0 }}
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
             </div>
             <div className="min-w-0 rounded-2xl bg-brand-purple p-6 text-center text-white shadow-xl">
               <h3 className="text-sm font-semibold uppercase tracking-[0.25em] text-brand-gold-light">
@@ -59,14 +61,11 @@ export default function LegacyOfHopePage() {
               </p>
             </div>
           </div>
-          <div className="mt-6 text-center">
-            <a
-              href="#pledge"
-              className="inline-block rounded-full bg-brand-gold px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold-light"
-            >
-              Choose Your Gift
-            </a>
-          </div>
+          <p className="mx-auto mt-8 max-w-3xl text-center text-lg italic leading-relaxed text-brand-charcoal">
+            Your gift, whatever the amount, becomes part of something bigger. It helps put food on a
+            table, opens doors to opportunity, supports a child&apos;s future, and strengthens an
+            entire community.
+          </p>
         </div>
       </Section>
  
@@ -136,17 +135,6 @@ export default function LegacyOfHopePage() {
           </div>
         </div>
         <div className="mt-6 text-center">
-          <p className="mx-auto mb-5 max-w-2xl text-lg italic leading-relaxed text-brand-charcoal">
-            Your gift, whatever the amount, becomes part of something bigger. It helps put food on a
-            table, opens doors to opportunity, supports a child&apos;s future, and strengthens an
-            entire community.
-          </p>
-          <a
-            href="#pledge"
-            className="mb-5 inline-block rounded-full bg-brand-gold-light px-8 py-3 font-semibold text-brand-purple shadow-md transition hover:bg-brand-gold lg:hidden"
-          >
-            Choose Your Gift
-          </a>
           <p className="font-heading text-2xl text-brand-gold-dark">Thank you, and God bless you!</p>
         </div>
       </Section>
